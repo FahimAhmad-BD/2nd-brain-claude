@@ -151,6 +151,17 @@ Covers every known issue with exact fixes.
 
 ---
 
+## The Complete 2nd Brain System
+
+This repo is part of a four-repo ecosystem. Each component works standalone or together.
+
+| Repo | What it does |
+|------|-------------|
+| [2nd-brain-claude](https://github.com/FahimAhmad-BD/2nd-brain-claude) | Connect your vault to Claude via MCP |
+| [2nd-brain-sync](https://github.com/FahimAhmad-BD/2nd-brain-sync) | Sync Calendar and Gmail into your vault nightly |
+| [2nd-brain-job-finder](https://github.com/FahimAhmad-BD/2nd-brain-job-finder) | Daily job search digest to Sheets and email |
+| [2nd-brain-phd-finder](https://github.com/FahimAhmad-BD/2nd-brain-phd-finder) | Match your research profile against faculty daily |
+
 ## Security
 
 Your vault data is protected by a Bearer token on every request. The Hugging Face server URL is public but without the correct token it returns 401 Unauthorized and exposes nothing.
